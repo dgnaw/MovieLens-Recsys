@@ -1,0 +1,24 @@
+# Core Data & Math
+numpy>=1.26.0
+pandas>=2.2.0
+scipy>=1.12.0
+pyarrow>=15.0.0
+
+# Data Mining & Machine Learning
+scikit-learn>=1.4.0
+mlxtend>=0.23.0
+lightgbm>=4.3.0
+networkx>=3.2.0
+python-louvain>=0.16
+
+# Visualization & Dashboard
+matplotlib>=3.8.0
+seaborn>=0.13.0
+plotly>=5.20.0
+streamlit>=1.33.0
+
+# Notebooks, Utilities & Testing
+jupyter>=1.0.0
+nbconvert>=7.16.0
+requests>=2.31.0
+pytest>=8.0.0
